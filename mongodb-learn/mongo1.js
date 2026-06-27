@@ -4,7 +4,7 @@ import mongoose from "mongoose";
 
 // NOTE: Connecting to mongoDB
 const connectionResponse = await mongoose.connect(
-  "mongodb+srv://user:mongodb@cluster0.mlduo9n.mongodb.net/week3",
+  "",
 );
 if (connectionResponse) {
   console.log("MongoDB connected...");
