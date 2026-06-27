@@ -4,7 +4,7 @@ import mongoose from "mongoose";
 import { boolean } from "zod";
 
 await mongoose.connect(
-    "mongodb+srv://user:mongodb@cluster0.mlduo9n.mongodb.net/week3"
+    ""
 );
 
 const schema = mongoose.Schema({
